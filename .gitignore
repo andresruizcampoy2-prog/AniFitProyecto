@@ -1,0 +1,10 @@
+# Frontend
+anifit-dashboard/node_modules/
+anifit-dashboard/dist/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
