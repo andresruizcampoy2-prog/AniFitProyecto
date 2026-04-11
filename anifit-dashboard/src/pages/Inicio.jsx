@@ -1,10 +1,7 @@
-import CollarCard from "../components/CollarCard";
 import SystemStatus from "../components/SystemStatus";
 import ActivityFeed from "../components/ActivityFeed";
 
 export default function Inicio() {
-  const collares = [1, 2, 3];
-
   return (
     <>
       <h1 className="page-title">Resumen general</h1>
@@ -14,11 +11,14 @@ export default function Inicio() {
         <ActivityFeed />
       </div>
 
-      <h2 className="section-title">Collares conectados</h2>
-      <div className="grid">
-        {collares.map(i => (
-          <CollarCard key={i} id={i} />
-        ))}
+      <div className="info-card">
+        <h2>Bienvenido a AniFit</h2>
+        <p>
+          Aquí puedes acceder a tu información personal y de configuración.
+        </p>
+        <p>
+          Usa la sección de <strong>Configuración</strong> para modificar tu cuenta y seguridad.
+        </p>
       </div>
     </>
   );

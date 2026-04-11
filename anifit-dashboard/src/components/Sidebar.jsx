@@ -9,7 +9,7 @@ export default function Sidebar() {
       <NavLink to="/ubicacion" className="nav-item">Ubicación</NavLink>
       <NavLink to="/temperatura" className="nav-item">Temperatura</NavLink>
       <NavLink to="/pulso" className="nav-item">Pulso</NavLink>
-      <NavLink to="/conectar" className="nav-item">Conectar</NavLink>
+      <NavLink to="/configuracion" className="nav-item">Configuración</NavLink>
     </aside>
   );
 }

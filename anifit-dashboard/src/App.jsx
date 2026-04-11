@@ -6,7 +6,7 @@ import Inicio from "./pages/Inicio";
 import Ubicacion from "./pages/Ubicacion";
 import Temperatura from "./pages/Temperatura";
 import Pulso from "./pages/Pulso";
-import Conectar from "./pages/Conectar";
+import Configuracion from "./pages/Configuracion";
 import Login from "./pages/Login";
 
 export default function App() {
@@ -28,7 +28,7 @@ export default function App() {
                   <Route path="/ubicacion" element={<Ubicacion />} />
                   <Route path="/temperatura" element={<Temperatura />} />
                   <Route path="/pulso" element={<Pulso />} />
-                  <Route path="/conectar" element={<Conectar />} />
+                  <Route path="/configuracion" element={<Configuracion />} />
                 </Routes>
               </Layout>
             </ProtectedRoute>

@@ -1,6 +1,6 @@
 export default function Header() {
   function logout() {
-    localStorage.removeItem("logged");
+    localStorage.removeItem("user");
     window.location.href = "/login";
   }
 
